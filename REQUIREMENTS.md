@@ -1,0 +1,41 @@
+# Requirements
+
+- **Backend (Python/FastAPI)**
+  - fastapi
+  - uvicorn
+  - python-multipart
+  - websockets
+  - opencv-python
+  - mediapipe
+  - numpy
+  - ultralytics
+  - python-dotenv
+  - streamlit
+  - insightface
+  - onnxruntime
+
+- **Frontend (Node.js/Vite/React)**
+  - Node.js (LTS recommended)
+  - npm
+  - Dependencies from package.json:
+    - axios: ^1.12.2
+    - react: ^19.1.1
+    - react-dom: ^19.1.1
+    - react-router-dom: ^7.9.4
+    - react-webcam: ^7.2.0
+  - Dev dependencies:
+    - @eslint/js: ^9.36.0
+    - @types/node: ^24.6.0
+    - @types/react: ^19.1.16
+    - @types/react-dom: ^19.1.9
+    - @vitejs/plugin-react: ^5.0.4
+    - autoprefixer: ^10.4.21
+    - eslint: ^9.36.0
+    - eslint-plugin-react-hooks: ^5.2.0
+    - eslint-plugin-react-refresh: ^0.4.22
+    - globals: ^16.4.0
+    - postcss: ^8.5.6
+    - tailwindcss: ^3.4.0
+    - typescript: ~5.9.3
+    - typescript-eslint: ^8.45.0
+    - vite: ^7.1.7
